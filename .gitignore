@@ -1,0 +1,6 @@
+data/
+mlruns/
+*.nc
+*.grib
+*.zarr
+.ipynb_checkpoints/
