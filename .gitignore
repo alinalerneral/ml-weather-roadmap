@@ -4,3 +4,12 @@ mlruns/
 *.grib
 *.zarr
 .ipynb_checkpoints/
+
+# large files that belong on Kaggle, not in git
+*.pkl
+*.pth
+*.zip
+*.tar.gz
+
+# macOS
+.DS_Store

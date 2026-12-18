@@ -1,0 +1,26 @@
+# Local environment for notebook 03 (01 and 02 run on Kaggle).
+# Python and the fastai/torch versions match Kaggle (December 2026), where the model was saved:
+# a saved fastai Learner only loads reliably with the same versions.
+#   conda env create -f environment.yml
+#   conda activate tc-intensity
+name: tc-intensity
+channels:
+  - conda-forge
+dependencies:
+  - python=3.13
+  - pip
+  - jupyterlab
+  - ipykernel
+  - pandas
+  - matplotlib
+  - scikit-learn
+  - xarray
+  - netcdf4
+  - requests
+  - tqdm
+  - pip:
+      - fastai==2.8.12
+      - fastcore==2.2.44
+      - plum-dispatch==2.9.0
+      - torch==2.11.0
+      - torchvision==0.26.0
